@@ -1,0 +1,8 @@
+{
+  "ram_size": 262144,
+  "page_size": 4096,
+  "tlb_size": 16,
+  "latency_tlb_ns": 1,
+  "latency_ram_ns": 10,
+  "latency_disk_ns": 10000000
+}
